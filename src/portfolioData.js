@@ -90,7 +90,7 @@ const portfolioData = {
       "Diseño responsivo de 1 a 4 columnas con animaciones hover, skeleton de carga y estética oscura inspirada en F1.",
     ],
     status:
-      "Plataforam SPA/PWA finalizada y desplegada en Vercel (pit-lane-spa.vercel.app) con cobertura multicategoría en tiempo real para 7 series (F!, F2, F3, Nascar, Indicar, WEC y MotoGP). Cuenta con integraciones de APIs en vivo (Jolpica F1, OpenF1 y ESPN/NASCAR Feeds), muros de pago interactivos con efecto blur, gestión completa de usuarios (Gratuito, Premium y Administrador) y una interfaz responsiva. El proyecto ha cumplido al 100% con las historias de usuario de su baklog bajo estándares IEEE 830 y metodología Scrum.",
+      "Plataforma SPA/PWA finalizada y desplegada en Vercel (pit-lane-spa.vercel.app) con cobertura multicategoría en tiempo real para 7 series (F!, F2, F3, Nascar, Indicar, WEC y MotoGP). Cuenta con integraciones de APIs en vivo (Jolpica F1, OpenF1 y ESPN/NASCAR Feeds), muros de pago interactivos con efecto blur, gestión completa de usuarios (Gratuito, Premium y Administrador) y una interfaz responsiva. El proyecto ha cumplido al 100% con las historias de usuario de su baklog bajo estándares IEEE 830 y metodología Scrum.",
   },
 
   contact: {
