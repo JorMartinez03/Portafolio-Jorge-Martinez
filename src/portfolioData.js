@@ -143,6 +143,7 @@ const portfolioData = {
     github: "https://github.com/JorMartinez03",
     linkedin:
       "https://www.linkedin.com/in/jorge-armando-martinez-maldonado-0482913a9/",
+    instagram: "https://www.instagram.com/jorge.martzz/",
   },
 };
 
