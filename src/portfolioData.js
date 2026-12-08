@@ -1,6 +1,7 @@
 import safenetImg from "./assets/Safenet1.png";
 import scrumversoImg from "./assets/Scrumverso.webp";
 import elicitAppImg from "./assets/ElicitApp.svg";
+import pitLaneImg from "./assets/PitLane.jpg";
 
 const portfolioData = {
   hero: {
@@ -41,6 +42,16 @@ const portfolioData = {
   ],
 
   projects: [
+    {
+      title: "PitLane | Calendario centralizado de automovilismo",
+      description:
+        "Plataforma unificada que centraliza calendarios, resultados y clasificaciones de las 7 categorías principales del automovilismo (F1, F2, F3, IndyCar, NASCAR, WEC y MotoGP). " +
+        "Incluye detección de la próxima carrera con countdown en vivo, autenticación de usuarios y clasificaciones premium.",
+      tags: ["React.js", "Vite", "Tailwind CSS", "React Router", "API REST"],
+      images: [pitLaneImg],
+      imageFit: "contain",
+      link: "https://pit-lane-spa.vercel.app",
+    },
     {
       title: "SafeNet | Diagnóstico de Seguridad Digital",
       description:
