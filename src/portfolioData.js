@@ -8,9 +8,9 @@ const portfolioData = {
     role: "Estudiante de Ingeniería de Software y Sistemas Computacionales",
     description:
       "Desarrollador front-end apasionado por crear interfaces modernas, accesibles y responsivas. " +
-      "Especializado en React.js y Tailwind CSS para construir experiencias de usuario intuitivas. " +
-      "Enfoque en código limpio, componentización y buenas prácticas de desarrollo web. " +
-      "Comprometido con el aprendizaje continuo y la resolución creativa de problemas.",
+      "Especializado en React.js, Vite y Tailwind CSS, construyo SPAs y PWAs que integran APIs y priorizan una experiencia de usuario intuitiva. " +
+      "Enfoque en código limpio, arquitectura por componentes y buenas prácticas de desarrollo web, " +
+      "con compromiso constante por aprender y resolver problemas de forma creativa.",
   },
 
   about: {
