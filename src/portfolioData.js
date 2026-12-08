@@ -15,10 +15,10 @@ const portfolioData = {
 
   about: {
     interests: [
-      "Mi enfoque principal está en el desarrollo web Front-End, la arquitectura limpia de componentes, el diseño responsivo y la lógica de programación aplicada. También me apasiona la automatización, los sistemas basados en hardware/software como Arduino y la optimización de flujos de información en entornos dinámicos.",
+      "Mi enfoque principal está en el desarrollo web Front-End: arquitectura limpia de componentes, diseño responsivo y lógica de programación aplicada. Disfruto transformar requerimientos en interfaces intuitivas, integrando APIs, gestionando estado y construyendo SPAs/PWAs con React, Vite y Tailwind CSS. También me interesa la automatización, la optimización de flujos de información y el trabajo en equipos ágiles, donde aporto organización, documentación y seguimiento de tareas.",
     ],
     learningAreas: [
-      "En el corto plazo, busco profundizar en el desarrollo Back-End utilizando entornos como Node.js, la gestión avanzada y optimización de bases de datos relacionales y no relacionales.",
+      "En el corto plazo, busco profundizar en el desarrollo Back-End con Node.js y Express, la gestión y optimización de bases de datos relacionales y no relacionales como PostgreSQL y Supabase, y las buenas prácticas de pruebas, seguridad y despliegue para construir aplicaciones completas y escalables.",
     ],
   },
 
@@ -27,14 +27,17 @@ const portfolioData = {
     "JavaScript (ES6+)",
     "Tailwind CSS",
     "HTML5 & CSS3",
+    "React Router",
+    "Consumo de APIs REST",
+    "Arquitectura SPA / PWA",
     "Git & GitHub",
     "Vite",
-    "Lógica de Programación",
-    "Estructuras de Control",
-    "Visual Studio Code (VS Code)",
-    "Bases de Datos (SQL & NoSQL)",
     "NPM (Node Package Manager)",
-    "Arquitectura Single Page Application (SPA)",
+    "Lógica de Programación",
+    "Bases de Datos (SQL & NoSQL)",
+    "Despliegue en Vercel",
+    "Visual Studio Code (VS Code)",
+    "Metodologías Ágiles (Scrum)",
   ],
 
   projects: [
