@@ -2,6 +2,10 @@ import safenetImg from "./assets/Safenet1.png";
 import scrumversoImg from "./assets/Scrumverso.webp";
 import elicitAppImg from "./assets/ElicitApp.svg";
 import pitLaneImg from "./assets/PitLane.jpg";
+import angelImg from "./assets/angel.png";
+import gustavoImg from "./assets/gustavo.png";
+import jorgeImg from "./assets/Perfil.png";
+import lobounidLogo from "./assets/lobounid-logo.png";
 
 const portfolioData = {
   hero: {
@@ -91,20 +95,47 @@ const portfolioData = {
   ],
 
   spaProject: {
-    title: "PitLane",
+    title: "Clubs UNID",
+    logo: lobounidLogo,
     problem:
-      "La dispersión y falta de centralización de los horarios, resultados y clasificaciones de las 7 categorías principales del automovilismo (F1, F2, F3, IndyCar, NASCAR, WEC y MotoGP), dificultando el seguimiento continuo para aficionados y la gestión de audiencias para creadores de contenido.",
+      "La gestión de clubes, convocatorias y actividades universitarias en UNID Campeche estaba dispersa entre procesos manuales y herramientas aisladas. Alumnos, presidentes de club y áreas administrativas no contaban con un punto único para postularse, dar seguimiento a inscripciones, registrar asistencias y mantenerse informados.",
     target:
-      "Entusiastas y aficionados del deporte motor de las 7 categorías (F1, F2, F3, IndyCar, NASCAR, WEC, MotoGP), creadores de contenido especializados y marcas que buscan pautar en el sector de automovilismo.",
+      "Comunidad universitaria de UNID Campeche: alumnos que buscan integrarse a clubes y actividades, presidentes y encargados de club, Coordinación VIVE, Rectoría y administración institucional.",
     features: [
-      "Calendario web interactivo con 115 carreras reales de la temporada 2026, cubriendo 7 categorías: F1, F2, F3, IndyCar, NASCAR, WEC y MotoGP.",
-      "Arquitectura SPA desacoplada en 3 capas (datos, lógica y presentación) con React 19, Vite 8, Tailwind CSS v4 y React Router.",
-      "Detección dinámica de la próxima carrera con countdown en vivo y estados past/next/upcoming calculados a partir de la fecha del sistema.",
-      "Sistema de autenticación con registro, login y muro de pago (paywall) para acceder a clasificaciones premium.",
-      "Diseño responsivo de 1 a 4 columnas con animaciones hover, skeleton de carga y estética oscura inspirada en F1.",
+      "Postulación en línea con formularios dinámicos, generación automática de bloques de evaluación y gestión de ofertas de ingreso por parte de los presidentes de club.",
+      "Paneles por rol (alumno, presidente, encargado, Coordinación VIVE, Rectoría y administración) con permisos, flujos de aprobación y validaciones en el backend.",
+      "Módulo de actividades y MEGAMISIONES con ediciones, formularios configurables, inscripciones para alumnos e invitados, aportaciones y cartas de regalo.",
+      "Pase de lista con QR y código de ocho caracteres, notificaciones en la aplicación y notificaciones nativas del navegador.",
+      "Mural digital y calendario académico con noticias, eventos y fechas institucionales, además de autenticación con cuenta institucional Microsoft (Azure MSAL).",
+      "Arquitectura SPA responsiva con React 19, Vite 8, Tailwind CSS 4 y React Router 7; API REST con Express y PostgreSQL, imágenes en Cloudinary y despliegue en Vercel, Render y Supabase.",
     ],
     status:
-      "Plataforma SPA/PWA finalizada y desplegada en Vercel (pit-lane-spa.vercel.app) con cobertura multicategoría en tiempo real para 7 series (F!, F2, F3, Nascar, Indicar, WEC y MotoGP). Cuenta con integraciones de APIs en vivo (Jolpica F1, OpenF1 y ESPN/NASCAR Feeds), muros de pago interactivos con efecto blur, gestión completa de usuarios (Gratuito, Premium y Administrador) y una interfaz responsiva. El proyecto ha cumplido al 100% con las historias de usuario de su baklog bajo estándares IEEE 830 y metodología Scrum.",
+      "Proyecto colaborativo en desarrollo activo y desplegado en clubsunid.com.mx. Integra frontend SPA, backend con API REST, base de datos PostgreSQL, autenticación institucional y módulos de clubes, actividades, mural y calendario, con migraciones documentadas y pruebas de integración.",
+    team: [
+      {
+        name: "Ángel",
+        role: "Project Lead, Product Owner, Tech Lead y Full Stack Developer",
+        description:
+          "Dirección del proyecto, ingeniería de requisitos, arquitectura, decisiones técnicas, comunicación con beneficiarios y desarrollo.",
+        photo: angelImg,
+      },
+      {
+        name: "Jorge",
+        role: "Scrum Master, Coordinador Operativo y Developer",
+        description:
+          "Organización de Sprints, seguimiento de tareas, coordinación interna, documentación del desarrollo y programación.",
+        photo: jorgeImg,
+      },
+      {
+        name: "Gustavo",
+        role: "QA Lead, Software Tester y Developer",
+        description:
+          "Planificación y ejecución de pruebas, control de calidad, registro de defectos y programación.",
+        photo: gustavoImg,
+      },
+    ],
+    link: "https://clubsunid.com.mx",
+    repo: "https://github.com/angelpeceromtzz-sudo/clubes-unid",
   },
 
   contact: {
